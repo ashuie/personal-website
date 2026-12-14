@@ -10,8 +10,8 @@ const SECTIONS = [
     title: 'major prints',
     layout: 'grid grid-cols-1 sm:grid-cols-2 gap-5 items-start',
     items: [
-      { src: 'major-blue-top.webp', alt: 'White-haired girl in a blue top', w: 1754, h: 2000 },
-      { src: 'major-fox-mask.webp', alt: 'Girl in a red kimono with a fox mask', w: 1304, h: 2000 },
+      { src: 'major-blue-top.webp', w: 1754, h: 2000 },
+      { src: 'major-fox-mask.webp', w: 1304, h: 2000 },
     ],
   },
   {
@@ -19,11 +19,11 @@ const SECTIONS = [
     title: 'stickers & keychains',
     layout: 'grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4',
     items: [
-      { src: 'sticker-pink-coral.webp', alt: 'Pink coral creature sticker', w: 1000, h: 1000 },
-      { src: 'sticker-poro.webp', alt: 'Fluffy creature sticking its tongue out', w: 1000, h: 1000 },
-      { src: 'sticker-glasses-cat.webp', alt: 'Cat with big glasses', w: 1000, h: 1000 },
-      { src: 'sticker-glasses-bunny.webp', alt: 'Bunny with big glasses', w: 1000, h: 1000 },
-      { src: 'sticker-glasses-bear.webp', alt: 'Bear with big glasses', w: 1000, h: 1000 },
+      { src: 'sticker-pink-coral.webp', w: 1000, h: 1000 },
+      { src: 'sticker-poro.webp', w: 1000, h: 1000 },
+      { src: 'sticker-glasses-cat.webp', w: 1000, h: 1000 },
+      { src: 'sticker-glasses-bunny.webp', w: 1000, h: 1000 },
+      { src: 'sticker-glasses-bear.webp', w: 1000, h: 1000 },
     ],
   },
   {
@@ -31,7 +31,7 @@ const SECTIONS = [
     title: 'greeting cards',
     layout: 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 items-start',
     items: [
-      { src: 'card-poro-birthday.webp', alt: 'Happy birthday card with a party-hat creature', w: 1143, h: 1600 },
+      { src: 'card-poro-birthday.webp', w: 1143, h: 1600 },
     ],
   },
   {
@@ -39,7 +39,7 @@ const SECTIONS = [
     title: 'minor prints',
     layout: 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 items-start',
     items: [
-      { src: 'minor-pink-hair.webp', alt: 'Pink-haired girl with flowers', w: 1800, h: 1752 },
+      { src: 'minor-pink-hair.webp', w: 1800, h: 1752 },
     ],
   },
   {
@@ -47,9 +47,9 @@ const SECTIONS = [
     title: 'older work',
     layout: 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 items-start',
     items: [
-      { src: 'older-pink-braids.webp', alt: 'Girl with long pink and green braids', w: 1484, h: 1800 },
-      { src: 'older-lanterns.webp', alt: 'Boy holding a mask among floating lanterns', w: 1125, h: 1800 },
-      { src: 'older-cat-ears.webp', alt: 'Chibi girl with cat ears sitting on a giant plush', w: 1200, h: 1200 },
+      { src: 'older-pink-braids.webp', w: 1484, h: 1800 },
+      { src: 'older-lanterns.webp', w: 1125, h: 1800 },
+      { src: 'older-cat-ears.webp', w: 1200, h: 1200 },
     ],
   },
   {
@@ -57,8 +57,8 @@ const SECTIONS = [
     title: 'sketches & wips',
     layout: 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 items-start',
     items: [
-      { src: 'sketch-dress.webp', alt: 'Sketch of a dark-haired girl in a lace dress', w: 1383, h: 1800 },
-      { src: 'wip-brown-streak.webp', alt: 'Work-in-progress portrait of a girl with a brown streak', w: 1600, h: 1600 },
+      { src: 'sketch-dress.webp', w: 1383, h: 1800 },
+      { src: 'wip-brown-streak.webp', w: 1600, h: 1600 },
     ],
   },
 ]
@@ -125,7 +125,7 @@ export default function Art() {
                 >
                   <img
                     src={`/art/${item.src}`}
-                    alt={item.alt}
+                    alt=""
                     width={item.w}
                     height={item.h}
                     loading="lazy"
@@ -157,7 +157,7 @@ export default function Art() {
           >
             <img
               src={`/art/${open.src}`}
-              alt={open.alt}
+              alt=""
               className="max-w-full max-h-full object-contain rounded-md"
             />
           </motion.div>
