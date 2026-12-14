@@ -66,3 +66,12 @@ body::after {
   background: rgba(249, 168, 212, 0.15);
   color: #f9a8d4;
 }
+
+/* Page fade-in */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
