@@ -26,6 +26,7 @@ const SECTIONS = [
       { src: 'sticker-glasses-bear.webp', w: 1000, h: 1000 },
       { src: 'sticker-fire-cat.webp', w: 1000, h: 1000 },
       { src: 'sticker-spheal-approval.webp', w: 1000, h: 1000 },
+      { src: 'sticker-balloon-blob.webp', w: 1000, h: 1000 },
     ],
   },
   {
