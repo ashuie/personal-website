@@ -38,6 +38,7 @@ const SECTIONS = [
       { src: 'keychain-base-lineart.webp', w: 1000, h: 1000 },
       { src: 'keychain-pink-fox.webp', w: 1000, h: 1000 },
     ],
+    note: 'more coming soon!',
   },
   {
     id: 'greeting-cards',
@@ -147,6 +148,10 @@ export default function Art() {
                 </button>
               ))}
             </div>
+
+            {section.note && (
+              <p className="mt-4 font-serif italic text-lg text-pink-300/80">{section.note}</p>
+            )}
           </section>
         ))}
 
