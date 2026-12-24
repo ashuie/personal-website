@@ -37,6 +37,7 @@ const SECTIONS = [
     items: [
       { src: 'keychain-base-lineart.webp', w: 1000, h: 1000 },
       { src: 'keychain-pink-fox.webp', w: 1000, h: 1000 },
+      { src: 'keychain-star-girl.webp', w: 1000, h: 1000 },
     ],
     note: 'more coming soon!',
   },
