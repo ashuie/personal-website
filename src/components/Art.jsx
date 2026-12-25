@@ -8,9 +8,11 @@ const SECTIONS = [
   {
     id: 'major-prints',
     title: 'major prints',
-    layout: 'grid grid-cols-1 sm:grid-cols-2 gap-5 items-start',
+    // Masonry columns: the WIP piece tucks under the shorter blue-top print.
+    layout: 'columns-1 sm:columns-2 gap-5 [&>*]:mb-5 [&>*]:break-inside-avoid',
     items: [
       { src: 'major-blue-top.webp', w: 1754, h: 2000 },
+      { src: 'major-elf-wip.webp', w: 2000, h: 1841, wip: true },
       { src: 'major-fox-mask.webp', w: 1304, h: 2000 },
     ],
   },
@@ -138,7 +140,7 @@ export default function Art() {
                   key={item.src}
                   type="button"
                   onClick={() => setOpen(item)}
-                  className="group block w-full overflow-hidden rounded-lg border border-gray-800 hover:border-pink-300/50 transition-colors duration-300 cursor-zoom-in"
+                  className="group relative block w-full overflow-hidden rounded-lg border border-gray-800 hover:border-pink-300/50 transition-colors duration-300 cursor-zoom-in"
                 >
                   <img
                     src={`/art/${item.src}`}
@@ -148,6 +150,11 @@ export default function Art() {
                     loading="lazy"
                     className="block w-full h-auto transition-transform duration-500 group-hover:scale-[1.02]"
                   />
+                  {item.wip && (
+                    <span className="absolute top-3 left-3 rounded-full border border-pink-300/40 bg-[#0a0b0f]/80 backdrop-blur-sm px-3 py-1 font-serif italic text-pink-300 text-base">
+                      work in progress
+                    </span>
+                  )}
                 </button>
               ))}
             </div>
