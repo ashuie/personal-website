@@ -43,17 +43,16 @@ export default function Contact() {
           </motion.h2>
 
           <motion.p {...fade(0.07)} className="text-sm text-gray-500 leading-relaxed mb-7 max-w-sm">
-            I'm currently seeking opportunities across internships (Summer 2027), research opportunities, and more.
             Please reach out with any opportunities!
           </motion.p>
 
           <motion.a
             {...fade(0.13)}
             href="mailto:ashley.c.feng@gmail.com"
-            className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-pink-300/[0.06] border border-pink-300/20 text-pink-300/80 text-sm hover:bg-pink-300/[0.11] hover:border-pink-300/40 hover:text-pink-300 transition-all duration-300 group mb-7"
+            className="inline-flex max-w-full items-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 rounded-full bg-pink-300/[0.06] border border-pink-300/20 text-pink-300/80 text-sm hover:bg-pink-300/[0.11] hover:border-pink-300/40 hover:text-pink-300 transition-all duration-300 group mb-7"
           >
-            <HiOutlineMail size={15} />
-            ashley.c.feng@gmail.com
+            <HiOutlineMail size={15} className="flex-shrink-0" />
+            <span className="truncate">ashley.c.feng@gmail.com</span>
             <span className="group-hover:translate-x-1 transition-transform duration-300 text-xs">→</span>
           </motion.a>
 

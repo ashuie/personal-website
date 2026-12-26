@@ -51,8 +51,7 @@ export default function About() {
             I'm interested in databases, distributed systems, and theory.
           </motion.p>
           <motion.p {...up(0.12)} className="text-sm text-gray-400 leading-relaxed mb-7">
-            I'm involved in Turing Scholars Student Association, Directed Reading Program,
-            Women in Computer Science, and volunteering with CS Roadshow and CS Ambassadors.
+            I'm involved in Turing Scholars Student Association, volunteering with CS Ambassadors, and have contributed open source to PyTorch.
           </motion.p>
 
           <motion.div {...up(0.16)}>

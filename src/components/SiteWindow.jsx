@@ -66,7 +66,9 @@ export default function SiteWindow() {
       </div>
 
       {/* Content */}
-      <div className="h-[52vh] sm:h-[60vh] lg:h-[70vh] overflow-y-auto flex flex-col">
+      {/* Below lg the window grows with its content so the page scrolls normally;
+          at lg it is a fixed-height pane with its own scroll. */}
+      <div className="min-h-[50vh] lg:min-h-0 lg:h-[70vh] lg:overflow-y-auto flex flex-col">
         <AnimatePresence mode="wait">
           <motion.div
             key={active}
@@ -74,11 +76,15 @@ export default function SiteWindow() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2, ease: 'easeInOut' }}
-            className={`w-full min-h-full flex flex-col ${active !== 'projects' ? 'justify-center' : ''}`}
+            className="w-full flex-1 flex flex-col"
           >
-            {active === 'about' && <About />}
-            {active === 'projects' && <Projects />}
-            {active === 'contact' && <Contact />}
+            {/* my-auto centers vertically but, unlike justify-center, never pushes
+                the top of tall content out of the scrollable area */}
+            <div className={active !== 'projects' ? 'my-auto' : ''}>
+              {active === 'about' && <About />}
+              {active === 'projects' && <Projects />}
+              {active === 'contact' && <Contact />}
+            </div>
           </motion.div>
         </AnimatePresence>
       </div>

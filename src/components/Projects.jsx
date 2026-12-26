@@ -95,15 +95,14 @@ function Card({ p, i }) {
 
 export default function Projects() {
   return (
-    <div className="w-full px-4 sm:px-6 py-5 sm:py-7">
+    <div className="w-full px-4 sm:px-8 py-5 sm:py-8">
       <motion.h2
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.35 }}
-        className="font-serif text-3xl text-gray-100 mb-6"
+        className="font-serif text-3xl text-gray-100 mb-5 leading-tight"
       >
-        things I've{' '}
-        <span className="italic text-pink-300">built</span>
+        <span className="italic text-pink-300">projects</span>
       </motion.h2>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
